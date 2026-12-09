@@ -28,6 +28,16 @@
 | 배포 | 2023.09, GitHub Pages |
 | 화면 | 메인, 신상품, 베스트, 알뜰쇼핑, 특가혜택, 회원가입 |
 
+## 🖼️ 화면
+
+<p align="center">
+  <img src="docs/images/main.jpg" width="800" alt="메인 화면" />
+</p>
+
+| 상품 목록 | 회원가입 |
+| :---: | :---: |
+| <img src="docs/images/list.jpg" width="400" alt="베스트 상품 목록 화면" /> | <img src="docs/images/signup.jpg" width="400" alt="회원가입 화면" /> |
+
 ## ✨ 주요 기능
 
 ### 상품 목록
@@ -85,7 +95,8 @@ kurly
 ├── static/         # React 빌드 결과물
 ├── data/           # 메인 슬라이드와 상품 목록 JSON
 ├── scss/, css/     # 스타일
-└── js/lib/         # 외부 라이브러리
+├── js/lib/         # 외부 라이브러리
+└── docs/images/    # README 이미지
 ```
 
 ## 🔧 남은 과제
