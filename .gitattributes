@@ -1,0 +1,7 @@
+# 언어 통계에서 빌드 결과물·외부 라이브러리 제외
+static/** linguist-generated
+js/lib/** linguist-vendored
+css/fonts.css linguist-vendored
+# SCSS를 컴파일한 CSS
+css/*.css linguist-generated
+scss/*.css linguist-generated
