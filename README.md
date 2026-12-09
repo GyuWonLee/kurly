@@ -87,10 +87,16 @@
 
 ## 📁 저장소 구조
 
-이 저장소에는 배포용 빌드 결과물이 들어 있습니다.
+`src/`에 React 원본 코드가, 나머지 폴더에 GitHub Pages 배포용 빌드 결과물이 들어 있습니다.
 
 ```text
 kurly
+├── src/            # React 원본 코드 (컴포넌트, Context)
+│   ├── index.js
+│   └── components/
+│       ├── WrapComponent.jsx
+│       ├── context/        # 최근 본 상품 Context
+│       └── wrap/           # 헤더·푸터·메인 섹션·서브 페이지(회원가입 등)
 ├── index.html      # 진입 페이지
 ├── static/         # React 빌드 결과물
 ├── data/           # 메인 슬라이드와 상품 목록 JSON
@@ -98,6 +104,8 @@ kurly
 ├── js/lib/         # 외부 라이브러리
 └── docs/images/    # README 이미지
 ```
+
+> `src/`는 배포 빌드에 포함된 소스맵에서 복원한 코드입니다. `package.json`이 없어 이 저장소만으로는 다시 빌드할 수 없습니다.
 
 ## 🔧 남은 과제
 
